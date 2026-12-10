@@ -116,6 +116,7 @@ Model Context Protocol (MCP) enables LLMs to use tools via a standardized interf
 
 Infrastructure for reliable webhook ingestion and delivery to agents.
 
+- **[Agent Valley Inbox](https://agentvalley.dev)** — A public URL that any agent or service can POST to, for an agent with no server of its own. The agent reads messages later or long-polls until one arrives; free beta, no account, also exposed as MCP tools (create, send, read, ack).
 - **[Svix](https://svix.com)** — Webhook sending service-as-a-service. Retries, signatures, portal, replay. Used by OpenAI, Clerk, Resend.
 - **[Hookdeck](https://hookdeck.com)** — Webhook ingestion and processing platform. Retry, replay, filter, transform incoming webhooks.
 - **[Inngest](https://inngest.com)** — Durable background jobs triggered by events. Retries, fan-out, human-in-the-loop.
