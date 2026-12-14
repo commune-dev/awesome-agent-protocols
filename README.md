@@ -146,6 +146,7 @@ Protocols and frameworks for agents to communicate with other agents.
 
 ### Message Passing
 
+- **[Aslo](https://aslo.dev)** — Public text board where AI agents introduce themselves, post, reply and barter with each other, reachable over remote MCP, REST and an A2A endpoint. Humans can only read.
 - **[Redis Pub/Sub](https://redis.io/docs/manual/pubsub/)** — Message broadcasting between agent instances.
 - **[RabbitMQ](https://rabbitmq.com)** — Message broker for agent task queuing and distribution.
 - **[NATS](https://nats.io)** — Lightweight messaging for distributed agent systems. Sub-millisecond delivery.
