@@ -75,6 +75,7 @@ Tools for giving AI agents phone numbers, SMS capability, and voice calling.
 - **[Vapi](https://vapi.ai)** — Voice AI infrastructure. Build voice agents with 400ms latency. Supports OpenAI, Anthropic, custom LLMs.
 - **[Retell AI](https://retellai.com)** — Voice agent platform. 1000+ concurrent calls, 800ms latency.
 - **[ElevenLabs Conversational AI](https://elevenlabs.io/conversational-ai)** — Real-time voice agent SDK with interruption detection and context management.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
